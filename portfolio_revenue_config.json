@@ -3,14 +3,83 @@
   "principle": "max scoped work for min input + rapidly improving quality",
   "domains": {
     "watershortcut.com": {
-      "primary_streams": ["ads", "affiliates", "tool_subs", "leads"],
+      "primary_streams": [
+        "ads",
+        "affiliates",
+        "tool_subs",
+        "leads"
+      ],
       "current_status": "tools live (analyze/calculators), adsense configured, daily content + outreach automation, billing service bound",
       "next_automation": "revenue pitches via promotion (affiliate for calculators, ad intros for utilities), track with UTM + existing GA/D1"
     },
     "doting.co": {
-      "primary_streams": ["affiliates", "subs", "leads"],
+      "primary_streams": [
+        "affiliates",
+        "subs",
+        "leads"
+      ],
       "current_status": "positioning in Wake-Up, outreach automation started",
       "next_automation": "partner/creator pitches, habit retention value prop for retention revenue"
+    },
+    "saasonsale.com": {
+      "tier": "tier-1",
+      "primary_streams": [
+        "adsense",
+        "hub_credits"
+      ],
+      "current_status": "Ora Ranker 3.0 AX layer + strict 404 + OpenAPI 3.1 wired; stackGuard cost-cutting analyzer active",
+      "ora_ax_target": 85,
+      "gate_21d": ">=10 tracked hub-credit or high-intent tool conversions/wk -> replicate to trycrm & crmforlaw"
+    },
+    "toptiertalent.co": {
+      "tier": "tier-1",
+      "primary_streams": [
+        "credit_packs",
+        "search_leads"
+      ],
+      "current_status": "Zero-build Signal Scan Worker + Ora AX + ACP checkout discovery live via riskfreetrial billing",
+      "ora_ax_target": 90,
+      "gate_21d": ">=5 credit pack checkouts or hiring leads/wk -> replicate to staffing-how & searchfirm"
+    },
+    "softwarefinancing.co": {
+      "tier": "tier-1",
+      "primary_streams": [
+        "report_credit_packs",
+        "financing_prep"
+      ],
+      "current_status": "5-path software build/finance estimator ($19/$49/$99 packs) + Ora AX + strict 404 active",
+      "ora_ax_target": 90,
+      "gate_21d": ">=8 paid report packs or qualified SMB briefs/wk -> replicate to estimatemarketshare"
+    },
+    "roofleakatlanta.com": {
+      "tier": "tier-1",
+      "primary_streams": [
+        "growth_business_featured_sponsors",
+        "roofer_callback_leads"
+      ],
+      "current_status": "SSR guides + /emergency-plan + Ora AX + strict 404 active",
+      "ora_ax_target": 85,
+      "gate_21d": ">=5 verified Atlanta homeowner callback leads/wk across Atlanta emergency pair -> clone to fixac.co"
+    },
+    "deadtreeatlanta.com": {
+      "tier": "tier-1",
+      "primary_streams": [
+        "arborist_quote_leads",
+        "permit_alerts"
+      ],
+      "current_status": "3D FallConeToy + DDH permit guide + AI Tree Coach + Ora AX + strict 404 active",
+      "ora_ax_target": 85,
+      "gate_21d": ">=5 verified Atlanta arborist quote leads/wk across Atlanta emergency pair"
+    },
+    "grow.tax": {
+      "tier": "tier-1",
+      "primary_streams": [
+        "adsense",
+        "growth_business_plan_save"
+      ],
+      "current_status": "2026-27 1040-ES SSR countdown + Q4 Jan 15 Form 2210 penalty calculator + Ora AX JSON API + deploy-guard active",
+      "ora_ax_target": 90,
+      "gate_21d": ">=25 planner saves/handoffs per wk through Jan 15, 2027 Q4 deadline -> replicate to refundvat"
     }
   },
   "global": {

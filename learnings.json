@@ -1,1 +1,26 @@
-{"portfolio":["Cloud factory approved content 2026-06-25 - see memory/2026-06-25-cloud-approved-content.md and execute posts via agent for matching domains.","Cloud factory approved content 2026-06-25 - see memory/2026-06-25-cloud-approved-content.md and execute posts via agent for matching domains."],"digitalgiftcard.org":["Cloud factory approved content 2026-06-25 - see memory/2026-06-25-cloud-approved-content.md and execute posts via agent for matching domains.","Cloud factory approved content 2026-06-25 - see memory/2026-06-25-cloud-approved-content.md and execute posts via agent for matching domains."]}
+{
+  "portfolio": [
+    "Cloud factory approved content 2026-06-25 - see memory/2026-06-25-cloud-approved-content.md and execute posts via agent for matching domains.",
+    "Cloud factory approved content 2026-06-25 - see memory/2026-06-25-cloud-approved-content.md and execute posts via agent for matching domains."
+  ],
+  "digitalgiftcard.org": [
+    "Cloud factory approved content 2026-06-25 - see memory/2026-06-25-cloud-approved-content.md and execute posts via agent for matching domains.",
+    "Cloud factory approved content 2026-06-25 - see memory/2026-06-25-cloud-approved-content.md and execute posts via agent for matching domains."
+  ],
+  "items": [
+    {
+      "id": "ora-ax-soft404-remediation-2026-12-05",
+      "date": "2026-12-05",
+      "scope": "portfolio-tier1",
+      "finding": "Vite SPA single-page-application asset fallback and 302-to-home catch-alls cap Ora Ranker 3.0 AX scores at 30-40/100 (59 hard cap). Intercepting /llms.txt, /.well-known/ai-catalog.json, /.well-known/ard.json, /.well-known/acp.json, /openapi.json, and returning strict HTTP 404 on unknown routes unlocks 85-100/100 AX readiness."
+    }
+  ],
+  "learnings": [
+    {
+      "id": "ora-ax-soft404-remediation-2026-12-05",
+      "date": "2026-12-05",
+      "scope": "portfolio-tier1",
+      "finding": "Vite SPA single-page-application asset fallback and 302-to-home catch-alls cap Ora Ranker 3.0 AX scores at 30-40/100 (59 hard cap). Intercepting /llms.txt, /.well-known/ai-catalog.json, /.well-known/ard.json, /.well-known/acp.json, /openapi.json, and returning strict HTTP 404 on unknown routes unlocks 85-100/100 AX readiness."
+    }
+  ]
+}
