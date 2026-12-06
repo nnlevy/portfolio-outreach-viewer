@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Quizbiz iPad">
+<link rel="manifest" href="/ipad.webmanifest">
+<link rel="stylesheet" href="./os-ipad.css">
+<title>Quizbiz OS — iPad Command &amp; Only-Nir Surf Deck</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="orb urgent" id="top-orb"></div>
+      <div>
+        <h1>Quizbiz OS · iPad Command &amp; Screensaver</h1>
+        <div class="sub">Synced live with Home Office (Ozer) &amp; Living Room TV (Doba) · Auto-surfs after 45s idle</div>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button class="btn primary" id="btn-launch-saver">Launch Screensaver Surf</button>
+      <a class="btn" href="/app">Wallet &amp; Iterate</a>
+    </div>
+  </header>
+
+  <section class="hero-queue" aria-label="Tasks only Nir can do">
+    <div class="hero-head">
+      <span class="kicker">⚡ TOP OF QUEUE — ONLY NIR CAN DO THESE</span>
+      <span id="only-nir-count" style="font-size:14px;font-weight:700;color:#fde68a">Syncing...</span>
+    </div>
+    <div class="task-list" id="task-list"></div>
+    <div class="add-row">
+      <input id="new-task-input" type="text" placeholder="Add an Only-Nir reminder (syncs to Ozer screensaver &amp; iPad)..." />
+      <button class="btn" id="btn-add-task">+ Add</button>
+    </div>
+  </section>
+
+  <div class="grid">
+    <section class="panel">
+      <h2>Live Fleet &amp; Revenue-Truth Pulse</h2>
+      <div id="fleet-stats"></div>
+    </section>
+    <section class="panel">
+      <h2>iPad 1-Tap Screen Launcher</h2>
+      <div class="dock">
+        <a class="tile" href="/nir"><span>Model X</span><small>/nir</small></a>
+        <a class="tile" href="/kaleigh"><span>Model 3</span><small>/kaleigh</small></a>
+        <a class="tile" href="/tv-dashboard"><span>Living Room</span><small>/tv-dashboard</small></a>
+        <a class="tile" href="/cats"><span>Cats</span><small>/cats</small></a>
+        <a class="tile" href="https://www.growth.business" target="_blank" rel="noopener"><span>Sponsors</span><small>growth.business</small></a>
+        <a class="tile" href="https://www.watershortcut.com" target="_blank" rel="noopener"><span>#1 Earner</span><small>watershortcut</small></a>
+      </div>
+    </section>
+  </div>
+
+  <div class="saver-overlay" id="saver-overlay">
+    <div class="saver-drift" id="saver-drift">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start">
+        <div>
+          <div class="saver-clock" id="saver-clock">--:--</div>
+          <div style="color:#94a3b8;font-size:16px;margin-top:6px">Quizbiz OS · iPad StandBy Surf · Tap background to wake deck</div>
+        </div>
+        <div style="text-align:right;color:#a5b4fc;font-size:15px;font-weight:600">
+          Ozer + Doba Active<br><span style="color:#86efac">18 / 68 Domains @ 100/100 Ora AX</span>
+        </div>
+      </div>
+      <div class="saver-surf-card" id="saver-card"></div>
+      <div class="saver-foot">
+        <span>Synced with Home Office Ozer Screensaver (:8789)</span>
+        <span>Tap anywhere outside card to exit screensaver</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="./os-ipad.js" defer></script>
+</body>
+</html>
